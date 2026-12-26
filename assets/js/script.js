@@ -7,30 +7,9 @@ $('a[href*=#]:not([href=#])').click(function() {
         target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
         if (target.length) {
             $('html,body').animate({
-                scrollTop: target.offset().top
+                scrollTop: target.offset().top - $('#navigation-bar').outerHeight()
             }, 1000);
             return false;
         }
     }
-});
-
-
-
-$(document).ready(function() {
-
-    // static navigationbar
-    var changeStyle = $('#navigation-bar');
-
-    function scroll() {
-        if ($(window).scrollTop() > 640) {
-            changeStyle.addClass('navbar-fixed-top');
-            changeStyle.addClass('one-page-nav');
-        } else {
-            changeStyle.removeClass('navbar-fixed-top');
-            changeStyle.removeClass('one-page-nav');
-        }
-    }
-
-    document.onscroll = scroll;
-
 });

@@ -487,3 +487,12 @@ a .rss:hover{
 		text-transform: uppercase;
 	}
 }
+
+/* Keep the header and menu visible while scrolling */
+#navigation-bar {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+html { scroll-padding-top: 130px; }
