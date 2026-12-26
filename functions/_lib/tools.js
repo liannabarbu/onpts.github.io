@@ -1,10 +1,7 @@
 // Every tool that asks for an email: id used by the page -> file in assets/tools and its display name.
 export const TOOLS = {
-  'ca-framework': { file: 'CoC-CA-Evaluation-Framework.pdf', name: 'CoC Collaborative Applicant Evaluation Framework' },
   'ca-rating-tool': { file: 'CoC-CA-Evaluation-Rating-Tool.xlsx', name: 'CoC Collaborative Applicant Rating Tool' },
-  'high-performance-framework': { file: 'CoC-High-Performance-Assessment.pdf', name: 'CoC High-Performance Assessment' },
   'high-performance-rating-tool': { file: 'CoC-High-Performance-Rating-Tool.xlsx', name: 'CoC High-Performance Rating Tool' },
-  'board-self-assessment': { file: 'CoC-Board-Self-Assessment.pdf', name: 'CoC Board Self-Assessment' },
   'board-results-tool': { file: 'CoC-Board-Self-Assessment-Results-Tool.xlsx', name: 'CoC Board Self-Assessment Results Tool' },
   'cash-flow': { file: 'Cash-Flow-Forecast-Tool.xlsx', name: 'Cash Flow Forecast Tool' },
   'budget-scenario': { file: 'Budget-Scenario-Planning-Tool.xlsx', name: 'Budget Scenario Planning Tool' },
