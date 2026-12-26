@@ -29,11 +29,14 @@ $(document).ready(function () {
 
     $form.submit(function (e) {
         e.preventDefault();
-        var fileName = 'download';
+        var fileName = 'download',
+            formData = new FormData($form[0]);
+        // Browser autofill may fill the hidden anti-spam field, so never send it from the page.
+        formData.delete('leave_blank');
         $submit.prop('disabled', true).text('Preparing...');
         showMessage('');
 
-        fetch($form.attr('action'), { method: 'POST', body: new FormData($form[0]) })
+        fetch($form.attr('action'), { method: 'POST', body: formData })
             .then(function (response) {
                 if (!response.ok) {
                     return response.json().then(function (data) {

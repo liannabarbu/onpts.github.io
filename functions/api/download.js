@@ -16,7 +16,7 @@ export async function onRequestPost({ request, env }) {
   }
 
   // Hidden field that people never see; only bots fill it in.
-  if (form.get('website')) return fail(400, 'Please fill in the form and try again.');
+  if (form.get('leave_blank')) return fail(400, 'Please fill in the form and try again.');
 
   const id = String(form.get('tool') || '');
   const tool = Object.hasOwn(TOOLS, id) ? TOOLS[id] : null;
