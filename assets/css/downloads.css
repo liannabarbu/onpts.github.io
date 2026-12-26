@@ -10,3 +10,4 @@
 #download-modal .download-message.is-error { color: #b3261e; }
 #download-modal .btn-sub { margin: 10px 0 0; }
 #download-modal .download-website { position: absolute; left: -9999px; }
+.about .btn-sub { white-space: normal; max-width: 100%; margin-left: 0; margin-right: 0; }

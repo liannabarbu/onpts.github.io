@@ -2,7 +2,7 @@
 export const TOOLS = {
   'ca-rating-tool': { file: 'CoC-CA-Evaluation-Rating-Tool.xlsx', name: 'CoC Collaborative Applicant Rating Tool' },
   'high-performance-rating-tool': { file: 'CoC-High-Performance-Rating-Tool.xlsx', name: 'CoC High-Performance Rating Tool' },
-  'board-results-tool': { file: 'CoC-Board-Self-Assessment-Results-Tool.xlsx', name: 'CoC Board Self-Assessment Results Tool' },
+  'board-results-tool': { file: 'CoC-Board-Self-Assessment-Results-Tool.xlsx', name: 'CoC Board Self-Assessment Tool' },
   'cash-flow': { file: 'Cash-Flow-Forecast-Tool.xlsx', name: 'Cash Flow Forecast Tool' },
   'budget-scenario': { file: 'Budget-Scenario-Planning-Tool.xlsx', name: 'Budget Scenario Planning Tool' },
   'risk-matrix': { file: 'Risk-Assessment-Matrix.pptx', name: 'Risk Assessment Matrix' },
