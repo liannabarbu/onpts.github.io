@@ -1,0 +1,12 @@
+.tool-button { text-align: center; }
+.tool-button .btn-sub { margin: 10px 0; }
+#download-modal .modal-content { border-radius: 0; }
+#download-modal .modal-title { font-family: 'RobotoCustom'; font-size: 20px; color: #333; }
+#download-modal label { font-family: 'RobotoCustom'; font-weight: 400; color: #555; }
+#download-modal input.form-control { border: 1px solid #999; color: #333; font-size: 16px; height: 42px; }
+#download-modal input.form-control:focus { border-color: #219ebc; }
+#download-modal .download-note { font-family: 'RobotoCustom'; font-weight: 400; font-size: 14px; color: #666; }
+#download-modal .download-message { font-family: 'RobotoCustom'; font-weight: 400; min-height: 22px; margin: 10px 0 0; color: #2e6b34; }
+#download-modal .download-message.is-error { color: #b3261e; }
+#download-modal .btn-sub { margin: 10px 0 0; }
+#download-modal .download-website { position: absolute; left: -9999px; }
